@@ -1,0 +1,12 @@
+# Ambientes virtuais
+venv/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Variáveis de ambiente e segredos
+.env
+
+# Arquivos gerados pelo Alembic (opcional, mas recomendado se for local)
+alembic/versions/*.py
